@@ -6,6 +6,8 @@ I spend my days where marketing, technology, and AI collide, usually with a crea
 
 This is my workbench. Expect experiments, working prototypes, half-built ideas with good bones, and a few finished pieces I'm proud of.
 
+**[Step inside the digital workshop](https://aharmon-marketing-engineer.github.io/)** to play with the projects and read the writing.
+
 ## What I'm building
 
 - **Agentic marketing systems.** Teams of AI agents that research, plan, and draft alongside real marketers, with a human signing off between every stage.
@@ -20,7 +22,7 @@ This is my workbench. Expect experiments, working prototypes, half-built ideas w
 
 ## What I'm writing
 
-I'm documenting the build of an agentic marketing ecosystem in a LinkedIn series: the wins, the walls, and the error messages that redrew the org chart. [Read the series](https://www.linkedin.com/in/andy-harmon-writes/recent-activity/articles/).
+I'm documenting the build of an agentic marketing ecosystem in a LinkedIn series: the wins, the walls, and the error messages that redrew the org chart. [Read the series](https://www.linkedin.com/pulse/how-would-actually-work-real-life-andrew-harmon-otbac/).
 
 ## Let's talk
 
